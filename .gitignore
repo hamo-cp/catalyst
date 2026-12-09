@@ -1,3 +1,7 @@
 /.tmp_edge_err.log
 /.tmp_http_err.log
 /.tmp_http_out.log
+
+# Local browser test output; never commit captured pages or logs.
+/.edge_dom_test.html
+/.route_test.err.log

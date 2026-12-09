@@ -15,7 +15,7 @@ A contract being logically documented is not the same as proving the current imp
 
 ## 2. Current repository evidence
 
-The current repository is a static/module-based PWA rather than a package-managed application. No `package.json` was found at repository root, and the recursive repository tree does not expose a `.github/workflows` test workflow or a conventional test suite. The repository does contain an empty `.edge_dom_test.html` and empty `.route_test.err.log` artifact, but these are not evidence of an executable test harness.
+The current repository is a static/module-based PWA rather than a package-managed application. No `package.json` was found at repository root, and the recursive repository tree does not expose a `.github/workflows` test workflow or a conventional test suite. Local browser smoke-test output is excluded from version control; it is not evidence of an executable test harness.
 
 The application entry point is `index.html` → `assets/js/main.js`, which imports ES modules and creates the application/router state. The manifest and service worker establish the PWA runtime. The service worker currently caches the application shell and datasets under a versioned cache name.
 
