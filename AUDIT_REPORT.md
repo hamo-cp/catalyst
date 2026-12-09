@@ -1,7 +1,7 @@
 ﻿# Chemistry App Audit Report
 
 Date: 2026-05-21
-Workspace: `C:\Users\ح\Desktop\catalyst`
+Workspace: repository checkout
 
 ## 1) Current Project Status
 - Project type: Static web app (HTML + embedded CSS + embedded JavaScript).
